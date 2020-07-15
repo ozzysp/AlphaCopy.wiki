@@ -1,1 +1,0 @@
-An Open Source project with GaroaLab Crew collaboration.
