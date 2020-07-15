@@ -1,0 +1,1 @@
+As agreed in our first meet up about project, I made the mockup for the app to discuss and new suggestions. The mockup was released on to Telegram group. Invite link here: https://t.me/joinchat/K-lrk09EB8N37ygHCxT_Vg 
