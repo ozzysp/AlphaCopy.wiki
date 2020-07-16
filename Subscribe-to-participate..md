@@ -1,2 +1,0 @@
-To organize all demands, we are making a list of participants. All who wants make part of this projects need to subscribe a Google Forms at this link: https://forms.gle/BsFcb7N3SfqsUz5G6 
-Let's keep our project well organized. Thanks. 
